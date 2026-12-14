@@ -1,0 +1,98 @@
+{
+  "name": "workbench",
+  "owner": {
+    "name": "Ozgur Dagdeviren"
+  },
+  "plugins": [
+    {
+      "name": "engineering-standards",
+      "displayName": "Engineering Standards",
+      "description": "Genel muhendislik standartlari: Clean Architecture .NET, MSSQL, PostgreSQL, React, legacy .NET.",
+      "author": {
+        "name": "Ozgur Dagdeviren"
+      },
+      "category": "development",
+      "homepage": "https://github.com/ozgurerrdem/ai-marketplace",
+      "source": "./plugins/engineering-standards"
+    },
+    {
+      "name": "andrej-karpathy-skills",
+      "displayName": "Karpathy Guidelines",
+      "description": "LLM kodlama hatalarini azaltan davranissal kurallar (Think Before Coding, Simplicity First, Surgical Changes).",
+      "author": {
+        "name": "forrestchang"
+      },
+      "category": "workflow",
+      "homepage": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/multica-ai/andrej-karpathy-skills.git",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "context-mode",
+      "displayName": "Context Mode",
+      "description": "Context penceresini koruyan MCP plugin: sandbox kod calistirma, FTS5 bilgi tabani, intent bazli arama.",
+      "author": {
+        "name": "Mert Koseoglu"
+      },
+      "category": "development",
+      "homepage": "https://github.com/mksglu/context-mode",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/mksglu/context-mode.git",
+        "path": "plugins/claude-code",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "displayName": "UI/UX Pro Max",
+      "description": "UI/UX tasarim zekasi: stil, renk paleti, font eslesmesi, grafik ve UX kurallari; React, Tailwind, shadcn/ui dahil 23 stack.",
+      "author": {
+        "name": "nextlevelbuilder"
+      },
+      "category": "design",
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "serena",
+      "displayName": "Serena",
+      "description": "LSP tabanli sembol duzeyi kod navigasyonu ve duzenleme (C# destekli).",
+      "author": {
+        "name": "Oraios AI"
+      },
+      "category": "development",
+      "homepage": "https://github.com/oraios/serena",
+      "source": "./plugins/serena"
+    },
+    {
+      "name": "context7",
+      "displayName": "Context7",
+      "description": "Kutuphanelerin surume ozel guncel dokumanlarini context'e ceker.",
+      "author": {
+        "name": "Upstash"
+      },
+      "category": "development",
+      "homepage": "https://github.com/upstash/context7",
+      "source": "./plugins/context7"
+    },
+    {
+      "name": "marketplace-setup",
+      "displayName": "Marketplace Setup",
+      "description": "Tek komutla tum on kosullari kurar, RTK hook'unu etkinlestirir, projeyi indeksler ve dogrular.",
+      "author": {
+        "name": "Ozgur Dagdeviren"
+      },
+      "category": "development",
+      "homepage": "https://github.com/ozgurerrdem/ai-marketplace",
+      "source": "./plugins/marketplace-setup"
+    }
+  ]
+}

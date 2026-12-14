@@ -1,0 +1,18 @@
+{
+  "extraKnownMarketplaces": {
+    "workbench": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/ozgurerrdem/ai-marketplace.git"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "andrej-karpathy-skills@workbench": true,
+    "context-mode@workbench": true,
+    "ui-ux-pro-max@workbench": true,
+    "serena@workbench": true,
+    "context7@workbench": true,
+    "marketplace-setup@workbench": true
+  }
+}

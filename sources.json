@@ -1,0 +1,74 @@
+[
+  {
+    "kind": "local",
+    "name": "engineering-standards",
+    "displayName": "Engineering Standards",
+    "description": "Genel muhendislik standartlari: Clean Architecture .NET, MSSQL, PostgreSQL, React, legacy .NET.",
+    "author": "Ozgur Dagdeviren",
+    "category": "development",
+    "optional": true,
+    "source": "./plugins/engineering-standards",
+    "homepage": "https://github.com/ozgurerrdem/ai-marketplace"
+  },
+  {
+    "kind": "plugin",
+    "name": "andrej-karpathy-skills",
+    "displayName": "Karpathy Guidelines",
+    "description": "LLM kodlama hatalarini azaltan davranissal kurallar (Think Before Coding, Simplicity First, Surgical Changes).",
+    "author": "forrestchang",
+    "category": "workflow",
+    "repo": "multica-ai/andrej-karpathy-skills",
+    "ref": "main"
+  },
+  {
+    "kind": "plugin",
+    "name": "context-mode",
+    "displayName": "Context Mode",
+    "description": "Context penceresini koruyan MCP plugin: sandbox kod calistirma, FTS5 bilgi tabani, intent bazli arama.",
+    "author": "Mert Koseoglu",
+    "category": "development",
+    "repo": "mksglu/context-mode",
+    "path": "plugins/claude-code",
+    "ref": "main"
+  },
+  {
+    "kind": "plugin",
+    "name": "ui-ux-pro-max",
+    "displayName": "UI/UX Pro Max",
+    "description": "UI/UX tasarim zekasi: stil, renk paleti, font eslesmesi, grafik ve UX kurallari; React, Tailwind, shadcn/ui dahil 23 stack.",
+    "author": "nextlevelbuilder",
+    "category": "design",
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "ref": "main"
+  },
+  {
+    "kind": "local",
+    "name": "serena",
+    "displayName": "Serena",
+    "description": "LSP tabanli sembol duzeyi kod navigasyonu ve duzenleme (C# destekli).",
+    "author": "Oraios AI",
+    "category": "development",
+    "homepage": "https://github.com/oraios/serena",
+    "source": "./plugins/serena"
+  },
+  {
+    "kind": "local",
+    "name": "context7",
+    "displayName": "Context7",
+    "description": "Kutuphanelerin surume ozel guncel dokumanlarini context'e ceker.",
+    "author": "Upstash",
+    "category": "development",
+    "homepage": "https://github.com/upstash/context7",
+    "source": "./plugins/context7"
+  },
+  {
+    "kind": "local",
+    "name": "marketplace-setup",
+    "displayName": "Marketplace Setup",
+    "description": "Tek komutla tum on kosullari kurar, RTK hook'unu etkinlestirir, projeyi indeksler ve dogrular.",
+    "author": "Ozgur Dagdeviren",
+    "category": "development",
+    "homepage": "https://github.com/ozgurerrdem/ai-marketplace",
+    "source": "./plugins/marketplace-setup"
+  }
+]
